@@ -8,5 +8,6 @@ Welcome to the JavaDoc wiki!
   > * Edgar Martínez 
   > * Richard Ojeda 
 ***Instrucciones:***
+
 El presente proyecto tiene como finalidad dar a conocer lo que es un JavaDoc, para que sirve y como se puede implementar en código 
 
