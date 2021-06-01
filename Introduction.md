@@ -6,7 +6,8 @@ Welcome to the JavaDoc wiki!
 ## Trabajo Grupal del Primer Bimestre (Carrera de Computación)
 **Integrantes:** 
   > * Edgar Martínez 
-  > * Richard Ojeda 
+  > * Richard Ojeda
+ 
 ***Instrucciones:***
 
 El presente proyecto tiene como finalidad dar a conocer lo que es un JavaDoc, para que sirve y como se puede implementar en código 
